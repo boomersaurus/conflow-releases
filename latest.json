@@ -1,15 +1,15 @@
 {
-  "version": "2.5.0",
-  "notes": "Neu in 2.5: Rechnungen monatsweise oder für einen frei gewählten Zeitraum, mehrere Entwürfe in einem Schritt ausstellen, mit Hinweis, wenn sich seit dem Entwurf etwas geändert hat. Die E-Rechnung nennt den Abrechnungszeitraum. Für alle: Erinnerung zum Sichern und weitere Telefonnummern bei Ihren Klienten.\n\nSigniert und bei Apple beglaubigt -- Programm und Installationsabbild.",
-  "pub_date": "2026-12-01T09:54:36Z",
+  "version": "2.5.11",
+  "notes": "Verbessert in 2.5: Der akademische Titel steht jetzt auch in der Anschrift, der Rechnungsempfänger hat eine zweite Zeile, lange Namen werden sauber umbrochen, und für Empfänger im Ausland steht das Land als letzte Zeile der Anschrift. Beim Stornieren fragt ConFlow, ob die Rechnung schon beim Klienten war – war sie es nicht, bleibt der Stornobeleg intern.\n\nSigniert und bei Apple beglaubigt -- Programm und Installationsabbild.",
+  "pub_date": "2026-12-10T21:27:05Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnovcVBXenVNb1lETW53TXVsdVBhSnlHc1lmb1NzRnJER0ptQlJNcHl1Rk4vUnJnczBaTFFhOENxTmtuaC9ncExHQWhNSnBCZTQwTGo1WmNNd3VaU3RPYUhmdW9iQmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE4NzE0CWZpbGU6Q29uRmxvdy5hcHAudGFyLmd6CmR5YlFjbFZ6VThXZERCKzYyejJoL0tlMksvV1JMNUJGUytBVFEzRk8xeVVjVFQvR2J3TnA4N3k3dlpWUElVTkt0c0FCdFlUT1FhYmVXUnJLZk9KaER3PT0K",
-      "url": "https://github.com/boomersaurus/conflow-releases/releases/download/v2.5.0P/ConFlow.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnovcVBXenVNb1hybW9hY2Y5SEViTVhMNVdBUEgyK2dSK29NTjNGWk8zYnR0b2p2MnJ0ZU1XeFI3aitoWk4vZzQvNWVLd2VoZ245UWs3YVQ5TmNPOW1kbW01aDJlRkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM3NzM2CWZpbGU6Q29uRmxvdy5hcHAudGFyLmd6Ci9hMW1malQ2TnlKN1VuNXdGY1JFOG42d1VpejJkS252dys4QVNYU0lqcFZhTUVQakdzNEdyaXZYK1M2S0xONFQ0RnoxSzZwZmNxR245dCt1WDErT0FBPT0K",
+      "url": "https://github.com/boomersaurus/conflow-releases/releases/download/v2.5.11P/ConFlow.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnovcVBXenVNb1lETW53TXVsdVBhSnlHc1lmb1NzRnJER0ptQlJNcHl1Rk4vUnJnczBaTFFhOENxTmtuaC9ncExHQWhNSnBCZTQwTGo1WmNNd3VaU3RPYUhmdW9iQmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE4NzE0CWZpbGU6Q29uRmxvdy5hcHAudGFyLmd6CmR5YlFjbFZ6VThXZERCKzYyejJoL0tlMksvV1JMNUJGUytBVFEzRk8xeVVjVFQvR2J3TnA4N3k3dlpWUElVTkt0c0FCdFlUT1FhYmVXUnJLZk9KaER3PT0K",
-      "url": "https://github.com/boomersaurus/conflow-releases/releases/download/v2.5.0P/ConFlow.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnovcVBXenVNb1hybW9hY2Y5SEViTVhMNVdBUEgyK2dSK29NTjNGWk8zYnR0b2p2MnJ0ZU1XeFI3aitoWk4vZzQvNWVLd2VoZ245UWs3YVQ5TmNPOW1kbW01aDJlRkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM3NzM2CWZpbGU6Q29uRmxvdy5hcHAudGFyLmd6Ci9hMW1malQ2TnlKN1VuNXdGY1JFOG42d1VpejJkS252dys4QVNYU0lqcFZhTUVQakdzNEdyaXZYK1M2S0xONFQ0RnoxSzZwZmNxR245dCt1WDErT0FBPT0K",
+      "url": "https://github.com/boomersaurus/conflow-releases/releases/download/v2.5.11P/ConFlow.app.tar.gz"
     }
   }
 }
